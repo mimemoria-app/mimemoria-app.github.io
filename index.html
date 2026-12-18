@@ -262,7 +262,7 @@ footer a { font-weight: 700; font-size: .85rem; text-decoration: none; }
       <article class="card"><span class="badge dev" data-i18n="b.dev">En desarrollo</span><h3 data-i18n="n6.t">Informe de almacenamiento</h3><p data-i18n="n6.d">Muestra cuánto espacio ocupa tu archivo y avisa a tiempo si iCloud se está llenando.</p></article>
       <article class="card"><span class="badge dev" data-i18n="b.dev">En desarrollo</span><h3 data-i18n="n7.t">Tu agente lleva tu nombre</h3><p data-i18n="n7.d">Tú eliges: una representación de ti, que lleva tu nombre automáticamente, o un agente independiente con un nombre propio. La app ya no llama «Alex» a todos.</p></article>
       <article class="card"><span class="badge dev" data-i18n="b.dev">En desarrollo</span><h3 data-i18n="n8.t">Copia en tu propio disco</h3><p data-i18n="n8.d">Opcional: una copia automática en un disco externo o una unidad de red de casa, por cable o wifi, en cuanto está conectado. Junto a iCloud o sin nube. Muestra la última copia y avisa si el disco lleva días sin conectarse. Copia mientras la app está abierta.</p></article>
-      <article class="card"><span class="badge test" data-i18n="b.test">En prueba</span><h3 data-i18n="n9.t">Elige la IA de tu agente</h3><p data-i18n="n9.d">En Ajustes → Conexión de IA eliges el proveedor predeterminado para este dispositivo y ves cuándo y por qué vía llegó la última respuesta.</p></article>
+      <article class="card"><span class="badge test" data-i18n="b.test">En prueba</span><h3 data-i18n="n9.t">Elige la IA de tu agente</h3><p data-i18n="n9.d">En Ajustes → Conexión de IA, comprueba si el modelo de Apple está disponible, elige cómo consultar a tu agente en este dispositivo y revisa cuándo llegó la última respuesta automática.</p></article>
     </div>
   </div>
 </section>
@@ -292,9 +292,10 @@ footer a { font-weight: 700; font-size: .85rem; text-decoration: none; }
         <h2 data-i18n="a.title">Una memoria con la que conversar.</h2>
         <p data-i18n="a.p1">Tú eliges el nombre de tu agente y las fuentes que puede consultar. Antes de enviar una pregunta revisas el texto exacto, incluidas las partes del perfil o los recuerdos que has seleccionado. Puedes retirar el permiso sin borrar el recuerdo.</p>
         <p data-i18n="a.apple">En un Mac compatible hemos probado cómo un atajo de Apple Intelligence envía la consulta a ChatGPT y devuelve la respuesta a MiMemoria sin clave API. El inicio de sesión opcional se gestiona en Apple Intelligence y Siri. MiMemoria no verifica tu cuenta ni tu plan.</p>
+        <p data-i18n="a.manual">¿Tu dispositivo no admite Apple Intelligence o lo tienes desactivado? El modo manual de ChatGPT se selecciona si no has elegido otra API. Revisa y copia la pregunta, pégala en ChatGPT y envíala tú mismo. La respuesta se queda en ChatGPT. MiMemoria nunca cambia automáticamente a una API de pago.</p>
         <p data-i18n="a.api">La beta permite elegir las API de Gemini, Claude y OpenAI. Cada consulta requiere tu propia clave y el identificador del modelo. MiMemoria no guarda la clave. Los tokens de entrada y salida pueden generar costes adicionales a tu suscripción.</p>
         <p data-i18n="a.p2">El entrenamiento de voz es opcional y solo para la propietaria. Una voz artificial basada en la suya está desactivada por defecto: por ahora solo se guarda el permiso, siempre revocable. Generar esa voz y conversar con tu agente como invitado son posibilidades futuras, no funciones activadas.</p>
-        <span class="pill" data-i18n="a.pill">Selección de IA · Disponible en la beta privada 0.6.12 (28)</span>
+        <span class="pill" data-i18n="a.pill">Selección por dispositivo · 0.6.12 (29) · iOS en beta privada · macOS en prueba interna, beta externa (28)</span>
       </div>
     </div>
   </div>
@@ -375,13 +376,14 @@ const T = {
     "p.c1": "This website is for information only: it shows and accesses no diary.", "p.c2": "No real memories, guest names, credentials or private files are published here.",
     "p.c3": "Sharing data with an AI must be an explicit decision for each request.", "p.c4": "Anything an AI adds is always marked as such. No ads and no selling of data.",
     "n9.t": "Choose your agent’s AI",
-    "n9.d": "In Settings → AI connection, choose a default provider for this device and see when and how the last reply arrived.",
+    "n9.d": "In Settings → AI connection, check whether the Apple model is available, choose how to contact your agent on this device and see when the last automatic reply arrived.",
     "a.apple": "On a compatible Mac, we tested sending a request to ChatGPT through an Apple Intelligence shortcut and receiving the reply in MiMemoria without an API key. Optional sign-in is managed in Apple Intelligence & Siri. MiMemoria cannot verify your account or plan.",
+    "a.manual": "If Apple Intelligence is unsupported or switched off, ChatGPT manual mode is selected unless you chose an API. Review and copy the question, paste it into ChatGPT and send it yourself. The reply stays in ChatGPT. MiMemoria never switches to a paid API automatically.",
     "a.api": "In the beta, you can select the Gemini, Claude or OpenAI API. Each request requires your own key and model ID. MiMemoria does not save the key. Input and output tokens may incur charges beyond your subscription.",
     "a.eyebrow": "The next step", "a.title": "A memory you can talk to.",
     "a.p1": "You choose your agent’s name and which sources it can use. Before sending a question, review the exact text, including any profile details or memories you selected. You can revoke permission without deleting the memory.",
     "a.p2": "Voice training is optional and for the owner only. An artificial voice based on hers is off by default: for now only the permission is stored, always revocable. Generating that voice and talking to your agent as a guest are future possibilities, not active features.",
-    "a.pill": "AI selection · Available in private beta 0.6.12 (28)",
+    "a.pill": "Device selection · 0.6.12 (29) · iOS private beta · macOS internal testing, external beta (28)",
     "s.eyebrow": "Roadmap", "s.title": "Coming soon.", "s.intro": "Confirmed ideas for upcoming versions. Not yet part of the app.",
     "s1.t": "Family tree", "s1.d": "The people in your life and how they are related, linked to your memories.",
     "s2.t": "Letters to the future", "s2.d": "Messages for someone special that open on a chosen date or moment.",
@@ -435,13 +437,14 @@ const T = {
     "p.c1": "Diese Webseite dient nur der Information: Sie zeigt kein Tagebuch und greift auf keines zu.", "p.c2": "Hier werden keine echten Erinnerungen, Gastnamen, Zugangsdaten oder privaten Dateien veröffentlicht.",
     "p.c3": "Daten mit einer KI zu teilen ist bei jeder Anfrage eine bewusste Entscheidung.", "p.c4": "Was eine KI ergänzt, ist immer gekennzeichnet. Keine Werbung, kein Datenverkauf.",
     "n9.t": "Die KI für deinen Agenten wählen",
-    "n9.d": "Unter Einstellungen → KI-Verbindung wählst du den Standardanbieter für dieses Gerät und siehst, wann und über welchen Weg die letzte Antwort kam.",
+    "n9.d": "Unter Einstellungen → KI-Verbindung siehst du, ob das Apple-Modell verfügbar ist. Wähle für jedes Gerät, wie du deinen Agenten fragst. Dort siehst du auch, wann die letzte automatische Antwort kam.",
     "a.apple": "Auf einem kompatiblen Mac haben wir getestet, wie ein Apple-Intelligence-Kurzbefehl eine Anfrage an ChatGPT sendet und die Antwort ohne API-Schlüssel an MiMemoria zurückgibt. Die optionale Anmeldung erfolgt unter Apple Intelligence & Siri. MiMemoria kann dein Konto und Abo nicht prüfen.",
+    "a.manual": "Wenn dein Gerät Apple Intelligence nicht unterstützt oder du es ausgeschaltet hast, ist der manuelle ChatGPT-Modus voreingestellt. Eine selbst gewählte API bleibt erhalten. Prüfe und kopiere deine Frage, füge sie in ChatGPT ein und sende sie dort ab. Die Antwort bleibt in ChatGPT. MiMemoria wechselt nie automatisch zu einer kostenpflichtigen API.",
     "a.api": "In der Beta kannst du auch die API von Gemini, Claude oder OpenAI wählen. Für jede Anfrage brauchst du einen eigenen Schlüssel und die Modell-ID. MiMemoria speichert den Schlüssel nicht. Eingabe- und Ausgabetokens können zusätzlich zum Abo Kosten verursachen.",
     "a.eyebrow": "Der nächste Schritt", "a.title": "Eine Erinnerung, mit der man sprechen kann.",
     "a.p1": "Du wählst den Namen deines Agenten und gibst einzelne Quellen frei. Vor dem Senden siehst du den genauen Text mit den ausgewählten Erinnerungen und Profilangaben. Du kannst die Freigabe zurücknehmen, ohne die Erinnerung zu löschen.",
     "a.p2": "Das Stimmtraining ist freiwillig und nur für die Eigentümerin. Eine künstliche Stimme nach ihrer ist standardmäßig aus: Vorerst wird nur die Erlaubnis gespeichert, jederzeit widerrufbar. Diese Stimme zu erzeugen und als Gast mit deinem Agenten zu sprechen sind künftige Möglichkeiten, keine aktiven Funktionen.",
-    "a.pill": "KI-Auswahl · Verfügbar in der privaten Beta 0.6.12 (28)",
+    "a.pill": "KI-Auswahl pro Gerät · 0.6.12 (29) · iOS in privater Beta · macOS intern, externe Beta (28)",
     "s.eyebrow": "Fahrplan", "s.title": "Demnächst.", "s.intro": "Bestätigte Ideen für kommende Versionen. Noch nicht Teil der App.",
     "s1.t": "Familienstammbaum", "s1.d": "Die Menschen in deinem Leben und wie sie zusammengehören, verknüpft mit deinen Erinnerungen.",
     "s2.t": "Briefe in die Zukunft", "s2.d": "Nachrichten für einen besonderen Menschen, die sich zu einem gewählten Datum oder Anlass öffnen.",
